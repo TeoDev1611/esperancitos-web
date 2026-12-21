@@ -1,0 +1,16 @@
+{
+  "id": "pilas-1-5-en-camino",
+  "type": "info",
+  "title": "🚀 Se viene Pilas! 1.5 para Android",
+  "body": "La nueva versión ya está en camino a Google Play: aulas libres, estudiar en grupo, pasar archivos en el aula sin internet, OCR en orden, Ver PDF dentro de la app y modo docente. Todavía no está disponible; te avisaremos aquí y en Instagram cuando salga. En iPhone ya la tienes al abrir la app.",
+  "campus": ["presencial", "virtual"],
+  "publishedAt": "2026-12-21T12:00:00-05:00",
+  "expiresAt": "2027-01-31T23:59:59-05:00",
+  "pinned": true,
+  "link": {
+    "url": "https://pilas-ec.vercel.app/cambios",
+    "label": "Ver lo que trae"
+  },
+  "minBuild": 1,
+  "maxBuild": 33
+}

@@ -192,6 +192,18 @@ try {
     border-radius: 4px;
   }
 
+  .upcoming-pill {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text);
+    padding: 2px 10px;
+    border: 1px dashed var(--border-strong);
+  }
+
+  .is-upcoming {
+    border-style: dashed;
+  }
+
   .version-date {
     font-family: monospace;
     font-size: 0.85rem;
@@ -319,15 +331,15 @@ try {
 
   <section class="version-timeline" aria-label="Línea de tiempo de versiones">
     {changelog.map((entry) => (
-      <article class="version-card">
+      <article class={`version-card${entry.upcoming ? ' is-upcoming' : ''}`}>
         <div class="version-header">
           <div class="version-identity">
             <span class="version-number">v{entry.version}</span>
             {entry.build && <span class="build-pill">build {entry.build}</span>}
           </div>
-          <time class="version-date" datetime={entry.date}>
-            {entry.date}
-          </time>
+          {entry.upcoming
+            ? <span class="upcoming-pill">Próximamente</span>
+            : <time class="version-date" datetime={entry.date}>{entry.date}</time>}
         </div>
 
         <h2 class="version-title">{entry.title}</h2>

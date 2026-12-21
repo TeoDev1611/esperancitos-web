@@ -63,11 +63,13 @@ const iosQr = await QRCode.toString(IOS_URL, qrOptions);
         </span>
       </a>
 
+      <p class="dl-soon"><b>Se viene la 1.5:</b> ya está en camino a Google Play, todavía no disponible. <a href="/cambios">Ver lo que trae</a></p>
+
       <ul class="dl-perks" aria-label="Lo que trae Pilas! en Android">
         <li><span aria-hidden="true">⏰</span> Alarma de entregas que suena con el teléfono bloqueado</li>
         <li><span aria-hidden="true">🔔</span> Avisos de notas, tareas y mensajes en segundo plano</li>
         <li><span aria-hidden="true">🧩</span> Widgets en tu pantalla de inicio</li>
-        <li><span aria-hidden="true">📡</span> Pasar archivos en el aula sin internet</li>
+        <li><span aria-hidden="true">📡</span> Pasar archivos en el aula sin internet <i>(llega con la 1.5)</i></li>
       </ul>
 
       <div class="dl-qr-row">
@@ -296,6 +298,14 @@ const iosQr = await QRCode.toString(IOS_URL, qrOptions);
   gap: 10px;
   font-size: 0.95rem;
   line-height: 1.45;
+}
+.dl-soon {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.dl-soon b {
+  color: var(--text);
 }
 .dl-perks {
   list-style: none;

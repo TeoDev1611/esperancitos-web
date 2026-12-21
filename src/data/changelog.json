@@ -1,5 +1,38 @@
 [
   {
+    "version": "1.5.0",
+    "date": "Próximamente",
+    "upcoming": true,
+    "title": "Se viene la 1.5 para Android",
+    "highlight": "Ya está en camino a Google Play; todavía no está disponible. En iPhone ya la tienes al abrir la app.",
+    "changes": [
+      {
+        "type": "feat",
+        "text": "Aulas libres: dónde estudiar ahora en tu campus."
+      },
+      {
+        "type": "feat",
+        "text": "Estudiar en grupo: huecos en común con tus amigos y un aula libre para la junta."
+      },
+      {
+        "type": "feat",
+        "text": "Pasar archivos en el aula sin internet: uno descarga y los demás reciben sin gastar datos."
+      },
+      {
+        "type": "feat",
+        "text": "Modo docente: entregas por calificar y horario, sin pedir la contraseña."
+      },
+      {
+        "type": "feat",
+        "text": "Ver PDF dentro de Pilas!, y OCR que copia el texto en el orden en que se lee."
+      },
+      {
+        "type": "feat",
+        "text": "Foros y materiales disponibles sin conexión, y un tour de bienvenida."
+      }
+    ]
+  },
+  {
     "version": "1.4.0",
     "date": "2026-11-16",
     "title": "Lanzamiento público en Google Play y llegada a iPhone",
