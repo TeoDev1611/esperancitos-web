@@ -77,7 +77,8 @@ const raw: Array<Omit<FaqEntry, "plainAnswer">> = [
       "<strong>Alarma de entregas:</strong> en Android suena con el teléfono bloqueado. En iPhone tus entregas se exportan al <strong>Calendario de iPhone</strong>, que te avisa aunque Pilas esté cerrada.",
       "<strong>Avisos de notas, tareas y mensajes:</strong> en Android llegan en segundo plano. En iPhone aparecen al abrir Pilas, y el ícono muestra el número de pendientes.",
       "<strong>Widgets:</strong> en Android hay widgets de Pilas. En iPhone usas los widgets del Calendario, que muestran tus entregas.",
-      "<strong>OCR (texto desde una foto)</strong> y <strong>bloqueo con PIN o huella:</strong> por ahora solo en Android.",
+      "<strong>Pasar archivos en el aula sin internet</strong> y <strong>bloqueo con PIN o huella:</strong> por ahora solo en Android.",
+      "<strong>OCR (texto desde una foto):</strong> en los dos. En iPhone, la primera vez descarga el lector (unos 5 MB) y luego funciona sin internet.",
     ],
   },
   {
@@ -119,7 +120,14 @@ const raw: Array<Omit<FaqEntry, "plainAnswer">> = [
     category: "seguridad",
     question: "¿Se guardan mis datos o contraseñas en algún servidor?",
     answer:
-      "<strong>No.</strong> Pilas! no tiene servidores que guarden tus notas, tus contraseñas ni tu horario: ni siquiera nosotros los vemos. La app habla directo con Moodle y Banner desde tu teléfono. Tus datos se guardan en tu teléfono, con el acceso a Moodle cifrado. No hay anuncios, ni analítica, ni cuentas de Pilas.",
+      "<strong>No.</strong> Pilas! no tiene servidores que guarden tus notas, tus contraseñas ni tu horario: ni siquiera nosotros los vemos. La app habla directo con Moodle y Banner desde tu teléfono. Tus datos se guardan en tu teléfono, con el acceso a Moodle cifrado. No hay anuncios ni cuentas de Pilas. Lo único que se envía son <a href=\"/privacidad#estadisticas\">sumas anónimas de uso</a>, que puedes apagar.",
+  },
+  {
+    id: "estadisticas-anonimas",
+    category: "seguridad",
+    question: "¿Pilas! me rastrea? ¿Qué son las estadísticas anónimas?",
+    answer:
+      "<strong>No te rastrea.</strong> Para mostrar en concursos si Pilas! ayuda de verdad, la app envía <strong>sumas por semana</strong>: cuántas veces se abrió, tareas a tiempo, datos ahorrados, archivos pasados en el aula. Sin nombre, correo, notas, cursos ni ningún identificador. Lo apagas en <strong>Ajustes ➔ Datos ➔ Impacto y privacidad</strong>, y ahí mismo ves exactamente qué se envía. Más detalle en la <a href=\"/privacidad#estadisticas\">Política de Privacidad</a>.",
   },
   {
     id: "cerrar-sesion",
@@ -283,7 +291,8 @@ const raw: Array<Omit<FaqEntry, "plainAnswer">> = [
       "<strong>Escáner de documentos</strong> con la cámara, <strong>firma</strong> dibujada y <strong>ZIP</strong>.",
       "<strong>Carátula universitaria</strong> con los logos ESPE o el logo de tu universidad, unida a tu deber.",
       "<strong>Diagnóstico de Moodle y de la red:</strong> te dice si se cayó Moodle o es tu internet.",
-      "<strong>OCR</strong> (texto desde una foto): solo en Android.",
+      "<strong>OCR</strong> (texto desde una foto, en orden de lectura), en Android y en iPhone.",
+      "Cada resultado se puede revisar con <strong>Ver PDF</strong> dentro de Pilas! antes de compartirlo o entregarlo.",
     ],
   },
   {

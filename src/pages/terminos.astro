@@ -4,7 +4,7 @@ import '@fontsource-variable/inter';
 import { SITE } from '../config/site';
 import AtelierCredits from '../components/AtelierCredits.astro';
 
-const lastUpdate = '16 de noviembre de 2026';
+const lastUpdate = '21 de diciembre de 2026';
 const contactEmail = SITE.social.email;
 
 const M = {
@@ -25,6 +25,7 @@ const toc = [
   { id: 'enlaces', label: 'Pilas! Links' },
   { id: 'comunidad', label: 'Avisos y negocios' },
   { id: 'herramientas', label: 'Herramientas web' },
+  { id: 'estadisticas', label: 'Estadísticas anónimas' },
   { id: 'propiedad', label: 'Propiedad intelectual' },
   { id: 'gratuidad', label: 'Gratuidad y aportes' },
   { id: 'responsabilidad', label: 'Garantías y responsabilidad' },
@@ -90,6 +91,7 @@ try {
         <ul class="tldr-list yes">
           <li><svg class="ico"><use href="#i-check"/></svg>Pilas! es gratis, sin publicidad y no vende tus datos.</li>
           <li><svg class="ico"><use href="#i-check"/></svg>Tus credenciales y notas viven solo en tu celular.</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>La app envía sumas anónimas de uso para medir su impacto; puedes apagarlo.</li>
           <li><svg class="ico"><use href="#i-check"/></svg>Puedes dejar de usarla cuando quieras: cierra sesión o desinstala.</li>
         </ul>
         <ul class="tldr-list no">
@@ -228,43 +230,48 @@ try {
           <p>La calculadora de notas, el compresor de PDF y demás herramientas del sitio procesan tus archivos y datos <strong>en tu propio navegador</strong>; no los subimos a ningún servidor. Los resultados se entregan tal cual: antes de subir un archivo comprimido a Moodle, revisa que se vea bien y que cumpla los requisitos de tu docente. Conserva siempre una copia del original.</p>
         </section>
 
+        <section class="card" id="estadisticas">
+          <h2><span class="sec-n">12</span>Estadísticas anónimas</h2>
+          <p>Para medir el impacto del proyecto, la app envía <strong>contadores anónimos por semana</strong> (aperturas, tareas a tiempo, datos ahorrados, archivos pasados en el aula, estudios en grupo, versión, plataforma y universidad ESPE/otra). Están activados por defecto y los puedes apagar en <strong>Ajustes ➔ Datos ➔ Impacto y privacidad</strong>. No incluyen ningún identificador ni datos académicos. El detalle está en la <a href="/privacidad#estadisticas">Política de Privacidad</a>.</p>
+        </section>
+
         <section class="card" id="propiedad">
-          <h2><span class="sec-n">12</span>Propiedad intelectual</h2>
+          <h2><span class="sec-n">13</span>Propiedad intelectual</h2>
           <p>La app, su código, el nombre <strong>Pilas!</strong>, la mascota, los logotipos, ilustraciones y el diseño del sitio nos pertenecen o los usamos con autorización. Te damos una licencia personal, gratuita, no exclusiva, intransferible y revocable para usar el Servicio con fines académicos personales, conforme a estas Condiciones.</p>
           <p>Tus datos académicos y el contenido que creas (notas, tareas, listas) son tuyos. Las marcas de universidades, Moodle, Banner, Google Play y Android pertenecen a sus respectivos titulares.</p>
         </section>
 
         <section class="card" id="gratuidad">
-          <h2><span class="sec-n">13</span>Gratuidad, publicidad y aportes</h2>
+          <h2><span class="sec-n">14</span>Gratuidad, publicidad y aportes</h2>
           <p>Pilas! es <strong>gratuita</strong>, sin anuncios y no vende tus datos. Si en algún momento habilitamos aportes voluntarios, estos serán donaciones para cubrir costos del proyecto (cuenta de desarrollador, dominio, infraestructura) y no te otorgan derechos adicionales sobre el Servicio.</p>
           <p>Si en el futuro ofrecemos funciones opcionales de pago, lo anunciaremos con anticipación, actualizaremos estas Condiciones con sus términos específicos y las funciones esenciales (horario, aulas, tareas y notas) seguirán siendo gratuitas.</p>
         </section>
 
         <section class="card" id="responsabilidad">
-          <h2><span class="sec-n">14</span>Garantías y limitación de responsabilidad</h2>
+          <h2><span class="sec-n">15</span>Garantías y limitación de responsabilidad</h2>
           <p>El Servicio se ofrece <strong>«tal cual» y «según disponibilidad»</strong>, sin garantías de ningún tipo, expresas o implícitas, incluidas las de funcionamiento ininterrumpido, ausencia de errores o idoneidad para un propósito concreto. Pilas! depende de plataformas de terceros (universidades, Moodle, Banner, Google, Vercel) que pueden cambiar o dejar de funcionar en cualquier momento.</p>
           <p>En la máxima medida permitida por la legislación ecuatoriana, no seremos responsables por daños indirectos, pérdida de datos, perjuicios académicos ni por fallas de servicios de terceros. Nada de lo aquí dispuesto limita los derechos que la ley te reconozca de forma irrenunciable.</p>
         </section>
 
         <section class="card" id="terminacion">
-          <h2><span class="sec-n">15</span>Suspensión y baja</h2>
+          <h2><span class="sec-n">16</span>Suspensión y baja</h2>
           <p>Puedes dejar de usar Pilas! en cualquier momento: cierra sesión desde <strong>Ajustes ➔ Cerrar sesión</strong> (borra tus datos locales) o desinstala la app. Como no tienes una cuenta en nuestros servidores, no hay nada más que eliminar.</p>
           <p>Podemos suspender, modificar o descontinuar total o parcialmente el Servicio, por ejemplo si una universidad lo solicita, si cambian sus plataformas o si detectamos un uso que incumpla estas Condiciones.</p>
         </section>
 
         <section class="card" id="cambios">
-          <h2><span class="sec-n">16</span>Cambios a estas condiciones</h2>
+          <h2><span class="sec-n">17</span>Cambios a estas condiciones</h2>
           <p>Podemos actualizar estas Condiciones a medida que Pilas! evolucione. Publicaremos la nueva versión en esta página con su fecha de actualización y, si el cambio es importante, lo anunciaremos en la app o en nuestros canales oficiales (<a href={IG} target="_blank" rel="noopener noreferrer">Instagram</a> y <a href={WA} target="_blank" rel="noopener noreferrer">canal de WhatsApp</a>). Si sigues usando el Servicio después del cambio, se entiende que aceptas la nueva versión.</p>
         </section>
 
         <section class="card" id="ley">
-          <h2><span class="sec-n">17</span>Ley aplicable</h2>
+          <h2><span class="sec-n">18</span>Ley aplicable</h2>
           <p>Estas Condiciones se rigen por las leyes de la República del Ecuador, incluida la Ley Orgánica de Protección de Datos Personales. Antes de cualquier reclamo formal, te pedimos escribirnos para intentar resolverlo de buena fe. Si no llegamos a un acuerdo, la controversia se someterá a los jueces competentes del Ecuador.</p>
           <p>Si alguna cláusula se considera inválida, el resto de las Condiciones sigue vigente.</p>
         </section>
 
         <section class="card" id="contacto">
-          <h2><span class="sec-n">18</span>Contacto</h2>
+          <h2><span class="sec-n">19</span>Contacto</h2>
           <p>¿Dudas sobre estas Condiciones, reportes de abuso o solicitudes sobre el directorio? Escríbenos a <a href={`mailto:${contactEmail}`}>{contactEmail}</a>. Respondemos lo antes posible.</p>
         </section>
       </div>

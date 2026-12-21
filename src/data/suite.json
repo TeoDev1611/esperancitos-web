@@ -31,7 +31,7 @@
     { "id": "cam-scanner", "name": "Escáner Móvil Nítido", "tag": "ALTA NITIDEZ", "icon": "📷", "desc": "Digitaliza apuntes en blanco y negro puro sin marcas de agua" },
     { "id": "digital-signature", "name": "Firma Digital Manuscrita", "tag": "TRANSPARENTE", "icon": "✍️", "desc": "Estampa tu firma transparente sobre informes y solicitudes en PDF" },
     { "id": "pdf-merge-split", "name": "Unir y Dividir Documentos PDF", "tag": "ORGANIZADOR", "icon": "📑", "desc": "Combina reportes, separa capítulos y reorganiza hojas sin internet" },
-    { "id": "ocr-reader", "name": "Lector OCR Offline (Pizarras y Libros)", "tag": "EXTRACTOR", "icon": "🔍", "desc": "Extrae texto editable de fotografías de pizarras y libros (solo Android)" },
+    { "id": "ocr-reader", "name": "Lector OCR Offline (Pizarras y Libros)", "tag": "EXTRACTOR", "icon": "🔍", "desc": "Extrae texto editable de fotografías de pizarras y libros, en orden y sin internet (Android y iPhone)" },
     { "id": "zip-encrypt", "name": "Empaquetador ZIP & Cifrado Local", "tag": "SEGURIDAD", "icon": "📦", "desc": "Comprime código y proyectos con contraseña local" },
     { "id": "exif-cleaner", "name": "Limpiador de Metadatos EXIF", "tag": "PRIVACIDAD", "icon": "🛡️", "desc": "Remueve GPS, modelo de cámara y fecha antes de subir fotos a la nube" },
     { "id": "classroom-decoder", "name": "Decodificador de Aulas y Bloques", "tag": "CAMPUS EXACTO", "icon": "📍", "desc": "Traductor de códigos de horario a bloques y pisos físicos" },

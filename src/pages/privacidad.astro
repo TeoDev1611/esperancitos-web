@@ -4,7 +4,7 @@ import '@fontsource-variable/inter';
 import { SITE } from '../config/site';
 import AtelierCredits from '../components/AtelierCredits.astro';
 
-const lastUpdate = '16 de noviembre de 2026';
+const lastUpdate = '21 de diciembre de 2026';
 const contactEmail = SITE.social.email;
 
 const V = {
@@ -57,7 +57,7 @@ try {
       <div>
         <span class="badge b-info"><svg class="ico"><use href="#i-shield"/></svg>Zero-Backend · Privacidad Radical</span>
         <h1>Política de Privacidad</h1>
-        <p class="lead">Pilas! no tiene servidores que guarden tus datos. Tu sesión, tus materias y tus notas viven únicamente en tu celular.</p>
+        <p class="lead">Pilas! no tiene servidores que guarden tus datos. Tu sesión, tus materias y tus notas viven únicamente en tu celular. Lo único que sale de la app son <a href="#estadisticas">sumas anónimas de uso</a>, que puedes apagar.</p>
         <p class="fine" style="margin-top:8px">Última actualización: {lastUpdate}</p>
       </div>
       <img class="guard-hero" src={M.guard} alt="Pilo con gorra y lentes oscuros, vigilando la privacidad" width="160" height="160">
@@ -68,6 +68,7 @@ try {
       <section class="card">
         <h2>En una frase: Arquitectura Zero-Backend real</h2>
         <p style="margin-top:10px">La <strong>aplicación móvil Pilas!</strong> se comunica directa y exclusivamente entre tu dispositivo y los portales institucionales oficiales de tu universidad (Banner y Moodle). Pilas! <strong>no cuenta con servidores intermedios</strong> que intercepten, guarden ni procesen tus contraseñas, notas, cédula ni horarios.</p>
+        <p style="margin-top:10px">Hay dos excepciones, y ninguna lleva datos tuyos: las <strong>estadísticas anónimas de impacto</strong> (solo sumas por semana, sin identificador) y la consulta de <strong>aulas libres y horario docente</strong>, que trae datos públicos de la búsqueda de clases de Banner. Las dos se explican abajo.</p>
       </section>
 
       <!-- 2. Aviso Legal e Independencia -->
@@ -80,7 +81,7 @@ try {
       <!-- 3. Tabla: Qué datos pasan por dónde -->
       <section class="card">
         <h2>¿Qué datos pasan por dónde?</h2>
-        <p style="margin-top:8px;color:var(--muted)">Transparencia total sobre los 5 canales y superficies que componen el ecosistema de Pilas!:</p>
+        <p style="margin-top:8px;color:var(--muted)">Transparencia total sobre los 7 canales y superficies que componen el ecosistema de Pilas!:</p>
         
         <div class="priv-table-wrap" style="margin-top:16px">
           <table class="priv-table">
@@ -129,9 +130,47 @@ try {
                 <td>Solo métricas agregadas globales (conteos numéricos de clics).</td>
                 <td>Cifras estadísticas agregadas sin identificación de usuarios.</td>
               </tr>
+              <tr>
+                <td><strong>(f) Estadísticas anónimas de la app</strong></td>
+                <td>Solo contadores por semana: aperturas de la app y sin internet, tareas a tiempo o tarde, archivos reabiertos sin internet y datos ahorrados, archivos pasados en el aula, estudios en grupo agendados; versión, plataforma y si es ESPE u otra universidad.</td>
+                <td>Una función de Pilas! en Vercel que <strong>solo suma</strong> esos números a los totales de la semana. No guarda IP, ni modelo del teléfono, ni ningún identificador.</td>
+                <td><span class="badge b-warn">SÍ</span> Solo las sumas. Nunca nombres, correos, notas, cursos, mensajes ni archivos.</td>
+                <td>Activadas por defecto; se apagan en la app cuando quieras (ver abajo). Los totales semanales se conservan para medir el impacto del proyecto.</td>
+              </tr>
+              <tr>
+                <td><strong>(g) Aulas libres y horario docente</strong></td>
+                <td>Campus y periodo; en el modo docente, el nombre que escribes para buscar tu horario.</td>
+                <td>Una función de Pilas! en Vercel consulta la <strong>búsqueda pública de clases de Banner</strong> (la que cualquiera ve sin iniciar sesión) y devuelve aulas y horarios.</td>
+                <td><span class="badge b-warn">SÍ</span> Solo datos públicos de Banner. Sin contraseñas ni datos de estudiantes.</td>
+                <td>No se guarda lo que buscas. La lista de aulas se guarda un día en la red de Vercel para no saturar Banner.</td>
+              </tr>
             </tbody>
           </table>
         </div>
+      </section>
+
+      <!-- 3b. Estadísticas anónimas de impacto -->
+      <section class="card" id="estadisticas">
+        <h2>Estadísticas anónimas de impacto</h2>
+        <p style="margin-top:10px">Pilas! participa en concursos de educación y necesita mostrar si de verdad ayuda: cuántos estudiantes la usan, cuántas tareas se entregan a tiempo, cuántos datos móviles se ahorran. Para eso la app envía <strong>sumas anónimas</strong>, como mucho una vez al día y solo de semanas completas.</p>
+        <dl class="rules one" style="margin-top:16px">
+          <div>
+            <dt>Qué se envía</dt>
+            <dd>Contadores por semana: aperturas de la app y aperturas sin internet; tareas entregadas a tiempo y tarde; archivos reabiertos sin volver a descargarlos y los MB ahorrados; archivos y MB pasados y recibidos en el aula; estudios en grupo agendados. Además, la versión de la app, la plataforma (Android, iPhone o web) y si es la ESPE u otra universidad.</dd>
+          </div>
+          <div>
+            <dt>Qué nunca se envía</dt>
+            <dd>Nombres, correos, cédula, notas, cursos, mensajes, archivos ni ubicación. No hay identificador de ningún tipo: ni de usuario, ni de teléfono, ni por semestre. El servidor rechaza cualquier dato que no esté en la lista de arriba.</dd>
+          </div>
+          <div>
+            <dt>Cómo se guarda</dt>
+            <dd>La función solo suma los números a los totales de cada semana; no guarda tu IP ni el navegador. Como cualquier hosting, Vercel registra la IP de cada visita en sus propios registros de acceso, que Pilas! no lee ni guarda.</dd>
+          </div>
+          <div>
+            <dt>Cómo apagarlo</dt>
+            <dd>En la app: <strong>Ajustes ➔ Datos ➔ Impacto y privacidad</strong>, o desde la tarjeta <strong>"Tu impacto"</strong> del Perfil. Ahí mismo, <strong>"Ver qué se envía"</strong> muestra exactamente los números de tu teléfono. Al abrir la app por primera vez también aparece un aviso con la opción <em>Apagar</em>.</dd>
+          </div>
+        </dl>
       </section>
 
       <!-- 4. Sección: Tus credenciales institucionales -->
